@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/new/platforma_sily">
+        <file>Zdjecie_platformy_z_kreskami.png</file>
+        <file>Zdjecie_platformy_z_kreskami_200px.png</file>
+        <file>function(3).png</file>
+        <file>function(2).png</file>
+        <file>function.png</file>
+        <file>function1.png</file>
+        <file>scattergraph.png</file>
+        <file>numbers1.png</file>
+        <file>numbers.png</file>
+        <file>numbers2.png</file>
+        <file>liniaPrzerywana.png</file>
+        <file>ciaglaLinia.png</file>
+        <file>liniaKropkowana.png</file>
+        <file>liniaKreskaKropkaKropka.png</file>
+        <file>liniaKreskaKropka.png</file>
+        <file>down-arrow.png</file>
+        <file>unit.png</file>
+        <file>errorBar.png</file>
+        <file>control-center.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>control-center.png</file>
+    </qresource>
+</RCC>
